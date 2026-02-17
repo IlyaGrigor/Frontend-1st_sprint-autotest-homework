@@ -1,15 +1,15 @@
 {
   "files": {
     "main.css": "/Frontend-1st_sprint-autotest-homework/static/css/main.073c9b0a.css",
-    "main.js": "/Frontend-1st_sprint-autotest-homework/static/js/main.c1738e19.js",
+    "main.js": "/Frontend-1st_sprint-autotest-homework/static/js/main.91d44653.js",
     "static/js/787.177e23c2.chunk.js": "/Frontend-1st_sprint-autotest-homework/static/js/787.177e23c2.chunk.js",
     "index.html": "/Frontend-1st_sprint-autotest-homework/index.html",
     "main.073c9b0a.css.map": "/Frontend-1st_sprint-autotest-homework/static/css/main.073c9b0a.css.map",
-    "main.c1738e19.js.map": "/Frontend-1st_sprint-autotest-homework/static/js/main.c1738e19.js.map",
+    "main.91d44653.js.map": "/Frontend-1st_sprint-autotest-homework/static/js/main.91d44653.js.map",
     "787.177e23c2.chunk.js.map": "/Frontend-1st_sprint-autotest-homework/static/js/787.177e23c2.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.073c9b0a.css",
-    "static/js/main.c1738e19.js"
+    "static/js/main.91d44653.js"
   ]
 }
