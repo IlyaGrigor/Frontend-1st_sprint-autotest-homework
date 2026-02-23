@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/Frontend-1st_sprint-autotest-homework/static/css/main.073c9b0a.css",
-    "main.js": "/Frontend-1st_sprint-autotest-homework/static/js/main.91d44653.js",
+    "main.css": "/Frontend-1st_sprint-autotest-homework/static/css/main.047b22f7.css",
+    "main.js": "/Frontend-1st_sprint-autotest-homework/static/js/main.4257e9ed.js",
     "static/js/787.177e23c2.chunk.js": "/Frontend-1st_sprint-autotest-homework/static/js/787.177e23c2.chunk.js",
     "index.html": "/Frontend-1st_sprint-autotest-homework/index.html",
-    "main.073c9b0a.css.map": "/Frontend-1st_sprint-autotest-homework/static/css/main.073c9b0a.css.map",
-    "main.91d44653.js.map": "/Frontend-1st_sprint-autotest-homework/static/js/main.91d44653.js.map",
+    "main.047b22f7.css.map": "/Frontend-1st_sprint-autotest-homework/static/css/main.047b22f7.css.map",
+    "main.4257e9ed.js.map": "/Frontend-1st_sprint-autotest-homework/static/js/main.4257e9ed.js.map",
     "787.177e23c2.chunk.js.map": "/Frontend-1st_sprint-autotest-homework/static/js/787.177e23c2.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.073c9b0a.css",
-    "static/js/main.91d44653.js"
+    "static/css/main.047b22f7.css",
+    "static/js/main.4257e9ed.js"
   ]
 }
